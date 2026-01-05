@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h1>Twitter Clone</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+            </nav>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="feed">
+            <!-- Tweet Input -->
+            <div class="tweet-box">
+                <img src="default-profile.jpg" alt="Profile" class="profile-pic">
+                <textarea id="tweet-input" placeholder="What's happening?"></textarea>
+                <button onclick="postTweet()">Tweet</button>
+            </div>
+
+            <!-- Tweets Feed -->
+            <div id="tweets-feed"></div>
+        </main>
+
+        <!-- Right Sidebar (Suggestions) -->
+        <aside class="right-sidebar">
+            <h3>Who to follow</h3>
+            <div id="suggestions"></div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+    <script>loadFeed(); loadSuggestions();</script>
+</body>
+</html>

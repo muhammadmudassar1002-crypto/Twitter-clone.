@@ -1,0 +1,38 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f0f2f5; }
+.container { display: flex; max-width: 1200px; margin: auto; }
+.sidebar, .right-sidebar { width: 250px; padding: 20px; background: white; }
+.feed { flex: 1; padding: 20px; }
+.tweet-box { display: flex; background: white; padding: 10px; margin-bottom: 20px; border-radius: 10px; }
+.profile-pic { width: 50px; height: 50px; border-radius: 50%; }
+textarea { flex: 1; margin: 0 10px; }
+.tweet { background: white; padding: 15px; margin-bottom: 10px; border-radius: 10px; }
+.actions button { background: none; border: none; cursor: pointer; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container { flex-direction: column; }
+    .sidebar, .right-sidebar { width: 100%; }
+}/* Make all buttons blue like real Twitter */
+button {
+    background: #1da1f2 !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    border-radius: 30px !important;
+    cursor: pointer !important;
+    font-weight: bold !important;
+    font-size: 16px !important;
+}
+
+button:hover {
+    background: #0d8bd9 !important;
+}
+
+/* Special fix for the main Tweet button */
+.tweet-box button {
+    background: #1da1f2;
+    color: white;
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-size: 16px;
+    align-self: flex-end;
